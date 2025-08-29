@@ -1,0 +1,68 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    width: 100%;
+    background-color: hsl(0, 0%, 8%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card{
+    height: 500px;
+    width: 280px;
+    border: 2px solid grey;
+    border-radius: 12px;
+    background-color: hsl(0, 0%, 12%);
+    padding-top: 25px;
+}
+.profile-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+.profile-content>img{
+    width: 30%;
+    border-radius: 50%;
+}
+.profile-content>h6{
+    color: hsl(75, 94%, 57%);
+    padding-top: 5px;
+}
+.profile-content>p{
+    font-size: 13px;
+}
+.social-links{
+    display: flex;
+    justify-content: center;
+
+}
+.social-links>ul{
+    list-style: none;
+    padding-top: 20px;
+}
+.social-links>ul>li{
+    /* border: 2px solid red; */
+    border-radius: 5px;
+    background-color:  hsl(0, 0%, 20%);
+    height: 32px;
+    width: 230px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+.social-links>ul>li:hover{
+    background-color: hsl(75, 94%, 57%);
+    color: black;
+}
+.social-links>ul>li>a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+
